@@ -16,26 +16,26 @@ If you have relevant work to add, feel free to open an issue.
 
 ![Overview of the Agentic MM-RAG pipeline.](assets/main.png)
 
-## :memo: Table of Contents
+## :memo:Table of Contents
 
 - **Core Tasks and Agentic Systems**
-  - [Visual Question-answering](#-visual-question-answering)
-  - [Other-modality QA](#-other-modality-qa)
-  - [Image Generation](#-image-generation)
-  - [Robot and Embodiment](#-robot-and-embodiment)
-  - [Web Agent](#-web-agent)
+  - [Visual Question-answering](#visual-question-answering)
+  - [Other-modality QA](#other-modality-qa)
+  - [Image Generation](#image-generation)
+  - [Robot and Embodiment](#robot-and-embodiment)
+  - [Web Agent](#web-agent)
 
 - **Domain-specific Applications**
-  - [Science](#-science)
-  - [Medicine](#-medicine)
-  - [Education](#-education)
-  - [Legal Affairs](#️-legal-affairs)
-  - [Sports and Wellness](#-sports-and-wellness)
+  - [Science](#science)
+  - [Medicine](#medicine)
+  - [Education](#education)
+  - [Legal Affairs](#️legal-affairs)
+  - [Sports and Wellness](#sports-and-wellness)
 
 - **Benchmarks and Evaluation**
-  - [Benchmark](#-benchmark)
+  - [Benchmark](#benchmark)
 
-## :eyes: Visual Question-answering
+## :eyes:Visual Question-answering
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -55,7 +55,7 @@ If you have relevant work to add, feel free to open an issue.
 | 2024/09 | [Training-Free Retrieval-Augmented Generation for Knowledge-Intensive Visual Question Answering](https://openreview.net/forum?id=IlleFmPNb6) | OpenReview | - |
 | 2023/11 | [Avis: Autonomous visual information seeking with large language model agent](https://arxiv.org/abs/2306.08129) | NeurIPS 2023 | - |
 
-## :link: Other-modality QA
+## :link:Other-modality QA
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -63,19 +63,19 @@ If you have relevant work to add, feel free to open an issue.
 | 2025/05 | [Learning to Route Queries Across Knowledge Bases for Step-wise Retrieval-Augmented Reasoning](https://arxiv.org/abs/2505.22095) | arXiv | [github](https://github.com/OpenBMB/R1-Router) |
 
 
-## :art: Image Generation
+## :art:Image Generation
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
 | 2025/09 | [Agentic AI with Orchestrator-Agent Trust: A Modular Visual Classification Framework with Trust-Aware Orchestration and RAG-Based Reasoning](https://arxiv.org/abs/2507.10571) | arXiv | [github](https://github.com/Applied-AI-Research-Lab/Orchestrator-Agent-Trust) |
 
-## :robot: Robot and Embodiment
+## :robot:Robot and Embodiment
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
 | 2025/01 | [Embodied-rag: General non-parametric embodied memory for retrieval and generation](https://arxiv.org/abs/2409.18313) | arXiv | [project](https://quanting-xie.github.io/Embodied-RAG-web/) |
 
-## :globe_with_meridians: Web Agent
+## :globe_with_meridians:Web Agent
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -84,7 +84,7 @@ If you have relevant work to add, feel free to open an issue.
 | 2025/09 | [Webwatcher: Breaking new frontier of vision-language deep research agent](https://arxiv.org/abs/2508.05748) | arXiv | [github](https://github.com/Alibaba-NLP/DeepResearch) |
 | 2025/07 | [WebSailor: Navigating Super-human Reasoning for Web Agent](https://arxiv.org/abs/2507.02592) | arXiv | [github](https://github.com/Alibaba-NLP/DeepResearch) |
 
-## :microscope: Science
+## :microscope:Science
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -93,7 +93,7 @@ If you have relevant work to add, feel free to open an issue.
 | 2025/04 | [Hm-rag: Hierarchical multi-agent multimodal retrieval augmented generation](https://arxiv.org/abs/2504.12330) | ACM MM 2025 | [github](https://github.com/ocean-luna/HMRAG) |
 | 2024/09 | [The ai scientist: Towards fully automated open-ended scientific discovery](https://arxiv.org/abs/2408.06292) | arXiv | [github](https://github.com/SakanaAI/AI-Scientist) |
 
-## :pill: Medicine
+## :pill:Medicine
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -103,7 +103,7 @@ If you have relevant work to add, feel free to open an issue.
 | 2025/05 | [Mmed-rag: Versatile multimodal rag system for medical vision language models](https://arxiv.org/abs/2410.13085) | ICLR 2025 | [github](https://github.com/richard-peng-xia/MMed-RAG) |
 | 2025/01 | [Towards interpretable radiology report generation via concept bottlenecks using a multi-agentic rag](https://arxiv.org/abs/2412.16086) | ECIR 2025 | [github](https://github.com/tifat58/IRR-with-CBM-RAG) |
 
-## :mortar_board: Education
+## :mortar_board:Education
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -111,14 +111,14 @@ If you have relevant work to add, feel free to open an issue.
 | 2025/06 | [Parrot: An Agentic Classroom AI](https://openreview.net/forum?id=qx8NYuQh4v) | ICML 2025 WS | - |
 | 2025/05 | [Uni-Retrieval: A Multi-Style Retrieval Framework for STEM's Education](https://aclanthology.org/2025.acl-long.502/) | ACL 2025 Main | [github](https://github.com/CuriseJia/ACL25-Uni-Retrieval) |
 
-## :balance_scale: Legal Affairs
+## :balance_scale:Legal Affairs
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
 | 2025/10 | [Agentic RAG-Based Legal Advisory Chatbot: A Knowledge-Driven Approach for Vietnamese Legal System](https://www.scitepress.org/Papers/2025/137354/137354.pdf) | IC3K 2025 | - |
 | 2025/09 | [PAKTON: A Multi-Agent Framework for Question Answering in Long Legal Agreements](https://aclanthology.org/2025.emnlp-main.403/) | EMNLP 2025 | [github](https://github.com/petrosrapto/PAKTON) |
 
-## :running: Sports and Wellness
+## :running:Sports and Wellness
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
@@ -128,7 +128,7 @@ If you have relevant work to add, feel free to open an issue.
 | 2025/03 | [GridMind: A Multi-Agent NLP Framework for Unified, Cross-Modal NFL Data Insights](https://arxiv.org/abs/2504.08747) | arXiv | - |
 | 2024/10 | [From barriers to tactics: A behavioral science-informed agentic workflow for personalized nutrition coaching](https://arxiv.org/abs/2410.14041) | arXiv | - |
 
-## :chart_with_upwards_trend: Benchmark
+## :chart_with_upwards_trend:Benchmark
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |

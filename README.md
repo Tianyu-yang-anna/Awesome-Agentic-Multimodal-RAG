@@ -19,21 +19,21 @@ If you have relevant work to add, feel free to open an issue.
 ## :memo: Table of Contents
 
 - **Core Tasks and Agentic Systems**
-  - [Visual Question-answering](#visual-question-answering)
-  - [Other-modality QA](#other-modality-qa)
-  - [Image Generation](#image-generation)
-  - [Robot and Embodiment](#robot-and-embodiment)
-  - [Web Agent](#web-agent)
+  - [Visual Question-answering](#-visual-question-answering)
+  - [Other-modality QA](#-other-modality-qa)
+  - [Image Generation](#-image-generation)
+  - [Robot and Embodiment](#-robot-and-embodiment)
+  - [Web Agent](#-web-agent)
 
 - **Domain-specific Applications**
-  - [Science](#science)
-  - [Medicine](#medicine)
-  - [Education](#education)
-  - [Legal Affairs](#legal-affairs)
-  - [Sports and Wellness](#sports-and-wellness)
+  - [Science](#-science)
+  - [Medicine](#-medicine)
+  - [Education](#-education)
+  - [Legal Affairs](#️-legal-affairs)
+  - [Sports and Wellness](#-sports-and-wellness)
 
 - **Benchmarks and Evaluation**
-  - [Benchmark](#benchmark)
+  - [Benchmark](#-benchmark)
 
 ## :eyes: Visual Question-answering
 

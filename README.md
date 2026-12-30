@@ -71,6 +71,7 @@ We summarize benchmarks across four evaluation dimensions: (1) **Retrieval Speci
 
 | Date | Paper | Venue | Page |
 | :--: | :-- | :--: | :--: |
+| 2026/12 | [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) | arXiv | [dataset](https://huggingface.co/datasets/sungguk/aicc-bench) |
 | 2025/10 | [CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning](https://arxiv.org/abs/2501.15470) | SIGIR-AP 2025 | - |
 | 2025/11 | [MC-Search: Benchmarking Multimodal Agentic RAG with Structured Reasoning Chains](https://openreview.net/forum?id=JEGDp1E4OH) | OpenReview | [github](https://github.com/YennNing/MC-Search) |
 | 2025/08 | [MM-BrowseComp: A Comprehensive Benchmark for Multimodal Browsing Agents](https://arxiv.org/abs/2508.13186) | arXiv | [github](https://github.com/MMBrowseComp/MM-BrowseComp) |
